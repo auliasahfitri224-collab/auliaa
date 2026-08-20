@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV Aulia Sahfitri - Rekayasa Perangkat Lunak">
+    <title>CV Aulia Sahfitri</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background-color: #525659;
+            color: #292929;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .cv-container {
+            width: 100%;
+            max-width: 900px;
+            min-height: 1100px;
+            background: white;
+            padding: 55px 65px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+        }
+
+        /* ================= HEADER ================= */
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 55px;
+        }
+
+        .avatar-box {
+            width: 145px;
+            height: 145px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .avatar-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-title {
+            flex: 1;
+        }
+
+        .profile-title h1 {
+            font-size: 52px;
+            font-weight: bold;
+            color: #171717;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .contact-header {
+            border-top: 2px solid #333;
+            border-bottom: 2px solid #333;
+            padding: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            font-size: 17px;
+        }
+
+        /* ================= SECTION ================= */
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 27px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #333;
+            color: #222;
+        }
+
+        .section p {
+            font-size: 18px;
+            line-height: 1.65;
+            text-align: justify;
+        }
+
+        /* ================= PENDIDIKAN ================= */
+
+        .education-item {
+            margin-bottom: 15px;
+        }
+
+        .education-item strong {
+            display: block;
+            font-size: 19px;
+            margin-bottom: 4px;
+        }
+
+        .education-item span {
+            font-size: 18px;
+        }
+
+        /* ================= PENGALAMAN ================= */
+
+        .experience-title {
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .experience-list {
+            padding-left: 25px;
+        }
+
+        .experience-list li {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+
+        /* ================= KEAHLIAN ================= */
+
+        .skills {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px 70px;
+            padding-left: 25px;
+        }
+
+        .skills li {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* ================= SERTIFIKASI ================= */
+
+        .certificate-list {
+            padding-left: 25px;
+        }
+
+        .certificate-list li {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 768px) {
+
+            body {
+                padding: 0;
+            }
+
+            .cv-container {
+                padding: 30px 25px;
+                min-height: auto;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+                margin-bottom: 35px;
+            }
+
+            .avatar-box {
+                width: 130px;
+                height: 130px;
+            }
+
+            .profile-title h1 {
+                font-size: 38px;
+            }
+
+            .contact-header {
+                flex-direction: column;
+                align-items: center;
+                font-size: 15px;
+            }
+
+            .section-title {
+                font-size: 23px;
+            }
+
+            .section p,
+            .experience-list li,
+            .skills li,
+            .certificate-list li {
+                font-size: 16px;
+            }
+
+            .skills {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="cv-container">
+
+    <!-- ================= HEADER ================= -->
+
+    <div class="header">
+
+        <div class="avatar-box">
+          <a href="https://ibb.co.com/G37R45Tn"><img src="https://i.ibb.co.com/k6KXsS15/MEITU-20260817-125712785.jpg" alt="MEITU-20260817-125712785" border="0"></a> alt="Foto Aulia Sahfitri">
+        </div>
+
+        <div class="profile-title">
+
+            <h1>Aulia Sahfitri</h1>
+
+            <div class="contact-header">
+                <span>+62 821-3293-7462</span>
+                <span>auliasahfitri224@gmail.com</span>
+                <span>Tanjung Harap</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PROFIL ================= -->
+
+    <div class="section">
+
+        <h2 class="section-title">Profil</h2>
+
+        <p>
+            Siswi SMK AKP GALANG jurusan Rekayasa Perangkat Lunak (RPL)
+            yang memiliki ketertarikan pada bidang teknologi, administrasi,
+            dan pengembangan website. Memiliki pengalaman dalam mengerjakan
+            proyek sekolah serta Praktik Kerja Lapangan (PKL). Mampu bekerja
+            secara individu maupun dalam tim, bertanggung jawab, disiplin,
+            teliti, dan memiliki kemauan untuk terus belajar serta
+            mengembangkan kemampuan.
+        </p>
+
+    </div>
+
+
+    <!-- ================= PENDIDIKAN ================= -->
+
+    <div class="section">
+
+        <h2 class="section-title">Pendidikan</h2>
+
+        <div class="education-item">
+
+            <strong>SMK AKP GALANG</strong>
+
+            <span>
+                Rekayasa Perangkat Lunak (RPL) — 2024–2027
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PENGALAMAN ================= -->
+
+    <div class="section">
+
+        <h2 class="section-title">Pengalaman</h2>
+
+        <div class="experience-title">
+            Praktik Kerja Lapangan (PKL) —
+            Dinas Sosial Kabupaten Deli Serdang,
+            Januari 2026 – Maret 2026
+        </div>
+
+        <ul class="experience-list">
+
+            <li>
+                Melakukan penginputan dan pengelolaan data
+                menggunakan Google Form.
+            </li>
+
+            <li>
+                Membantu proses administrasi dan pelayanan masyarakat.
+            </li>
+
+            <li>
+                Membantu pengelolaan data pada kegiatan
+                pemberdayaan sosial.
+            </li>
+
+            <li>
+                Melaksanakan tugas sesuai arahan pembimbing
+                dengan teliti dan bertanggung jawab.
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- ================= KEAHLIAN ================= -->
+
+    <div class="section">
+
+        <h2 class="section-title">Keahlian</h2>
+
+        <ul class="skills">
+
+            <li>Microsoft Word</li>
+            <li>Komunikasi</li>
+
+            <li>phpMyAdmin</li>
+            <li>Kerja sama tim</li>
+
+            <li>Pengelolaan data</li>
+            <li>Teliti dan bertanggung jawab</li>
+
+            <li>HTML &amp; CSS</li>
+            <li>PHP dasar</li>
+
+            <li>Microsoft PowerPoint</li>
+            <li>Disiplin</li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- ================= PELATIHAN ================= -->
+
+    <div class="section">
+
+        <h2 class="section-title">
+            Pelatihan dan Sertifikasi
+        </h2>
+
+        <ul class="certificate-list">
+
+            <li>
+                Sertifikat Praktik Kerja Lapangan
+                Dinas Sosial Deli Serdang
+            </li>
+
+            <li>
+                Sertifikat Ujian Kompetensi Keahlian
+                Rekayasa Perangkat Lunak
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
